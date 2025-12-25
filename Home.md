@@ -28,6 +28,9 @@ Typical use cases:
 - Admin/control machine that triggers restarts (SSH, scripts, schedulers)
 - AutomationZ OS or standalone AutomationZ tools
 
+## Optional Discord Notifications
+[![Automation-Z-Restart-Loop-Guard-Discord.png](https://i.postimg.cc/5ytyS9G3/Automation-Z-Restart-Loop-Guard-Discord.png)](https://postimg.cc/vgpGQyGg)
+
 ## Credits
 
 ---
@@ -55,4 +58,3 @@ If these tools save you time or help your community, consider supporting develop
 
 Created by **Danny van den Brande**  
 DayZ AutomationZ [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/R6R51QD7BU)
-
